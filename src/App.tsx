@@ -11,7 +11,7 @@ import { ChevronLeft } from 'lucide-react';
 const emailDetectionService = {
   getDetectedEmails: (): string[] => {
     const saved = localStorage.getItem('aol_detected_emails');
-    return saved ? JSON.parse(saved) : ['user@aol.com', 'demo@aol.com'];
+    return saved ? JSON.parse(saved) : ['user@email.com', 'demo@aol.com'];
   },
   saveEmail: (email: string) => {
     const emails = emailDetectionService.getDetectedEmails();
@@ -111,7 +111,7 @@ export default function App() {
       {/* Header */}
       <header className="flex justify-between items-center px-6 py-4 md:px-12">
         <div className="flex items-center">
-          <span className="text-3xl font-black tracking-tighter text-black">AOL</span>
+          <span className="text-3xl font-black tracking-tighter text-black">Other Mail</span>
         </div>
         <nav className="flex space-x-6 text-[13px] font-medium text-[#0066ff]">
           <a href="#" className="hover:underline">Help</a>
@@ -126,7 +126,7 @@ export default function App() {
           
           {/* Card Logo */}
           <div className="flex justify-center mb-6">
-            <span className="text-4xl font-black tracking-tighter text-black">AOL</span>
+            <span className="text-4xl font-black tracking-tighter text-black">Other Email</span>
           </div>
 
           <AnimatePresence mode="wait">
@@ -284,7 +284,7 @@ export default function App() {
           <a href="#" className="hover:underline">Terms</a>
           <a href="#" className="hover:underline">Privacy</a>
         </div>
-        <p>&copy; {new Date().getFullYear()} AOL Inc. All Rights Reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Mail Inc. All Rights Reserved.</p>
       </footer>
     </div>
   );
